@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - No Friction
+  - Ball
+  - NoCount
+  - Net
+  - Trap
+  - BackWall
+  - Character
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Wall
+  - Swing
+  - Player
+  - Ball
+  - Trap
+  - Net
+  - PostProcessing
+  - IgnoredCollision
+  - PlayerBody
+  - ForegroundUI
+  - Floor
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 305131453
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: TopPlayer
+    uniqueID: 2727755571
+    locked: 0
+  - name: Net
+    uniqueID: 2134935389
+    locked: 0
+  - name: Net Score
+    uniqueID: 11165879
+    locked: 0
+  - name: Trailer
+    uniqueID: 3743353179
+    locked: 0
+  - name: Ball
+    uniqueID: 1431281031
+    locked: 0
+  - name: BottomPlayer
+    uniqueID: 3142378985
+    locked: 0
+  - name: BottomWall
+    uniqueID: 1134695441
+    locked: 0
+  - name: UI Background
+    uniqueID: 495147365
+    locked: 0
+  - name: UI Particle
+    uniqueID: 4140839581
+    locked: 0
+  - name: UI
+    uniqueID: 1787379259
+    locked: 0
+  - name: Foreground
+    uniqueID: 3849498783
+    locked: 0

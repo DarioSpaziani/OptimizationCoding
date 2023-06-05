@@ -1,0 +1,3974 @@
+fileFormatVersion: 2
+guid: 0ec06bfa1999c984cb944cbf1f5ab2a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: no-fame_avatar_0
+  - first:
+      213: 21300002
+    second: no-fame_avatar_1
+  - first:
+      213: 21300004
+    second: no-fame_avatar_2
+  - first:
+      213: 21300006
+    second: no-fame_avatar_3
+  - first:
+      213: 21300008
+    second: no-fame_avatar_4
+  - first:
+      213: 21300010
+    second: no-fame_avatar_5
+  - first:
+      213: 21300012
+    second: no-fame_avatar_6
+  - first:
+      213: 21300014
+    second: no-fame_avatar_7
+  - first:
+      213: 21300016
+    second: no-fame_avatar_8
+  - first:
+      213: 21300018
+    second: no-fame_avatar_9
+  - first:
+      213: 21300020
+    second: no-fame_avatar_10
+  - first:
+      213: 21300022
+    second: no-fame_avatar_11
+  - first:
+      213: 21300024
+    second: no-fame_avatar_12
+  - first:
+      213: 21300026
+    second: no-fame_avatar_13
+  - first:
+      213: 21300028
+    second: no-fame_avatar_14
+  - first:
+      213: 21300030
+    second: no-fame_avatar_15
+  - first:
+      213: 21300032
+    second: no-fame_avatar_16
+  - first:
+      213: 21300034
+    second: no-fame_avatar_17
+  - first:
+      213: 21300036
+    second: no-fame_avatar_18
+  - first:
+      213: 21300038
+    second: no-fame_avatar_19
+  - first:
+      213: 21300040
+    second: no-fame_avatar_20
+  - first:
+      213: 21300042
+    second: no-fame_avatar_21
+  - first:
+      213: 21300044
+    second: no-fame_avatar_22
+  - first:
+      213: 21300046
+    second: no-fame_avatar_23
+  - first:
+      213: 21300048
+    second: no-fame_avatar_24
+  - first:
+      213: 21300050
+    second: no-fame_avatar_25
+  - first:
+      213: 21300052
+    second: no-fame_avatar_26
+  - first:
+      213: 21300054
+    second: no-fame_avatar_27
+  - first:
+      213: 21300056
+    second: no-fame_avatar_28
+  - first:
+      213: 21300058
+    second: no-fame_avatar_29
+  - first:
+      213: 21300060
+    second: no-fame_avatar_30
+  - first:
+      213: 21300062
+    second: no-fame_avatar_31
+  - first:
+      213: 21300064
+    second: no-fame_avatar_32
+  - first:
+      213: 21300066
+    second: no-fame_avatar_33
+  - first:
+      213: 21300068
+    second: no-fame_avatar_34
+  - first:
+      213: 21300070
+    second: no-fame_avatar_35
+  - first:
+      213: 21300072
+    second: no-fame_avatar_36
+  - first:
+      213: 21300074
+    second: no-fame_avatar_37
+  - first:
+      213: 21300076
+    second: no-fame_avatar_38
+  - first:
+      213: 21300078
+    second: no-fame_avatar_39
+  - first:
+      213: 21300080
+    second: no-fame_avatar_40
+  - first:
+      213: 21300082
+    second: no-fame_avatar_41
+  - first:
+      213: 21300084
+    second: no-fame_avatar_42
+  - first:
+      213: 21300086
+    second: no-fame_avatar_43
+  - first:
+      213: 21300088
+    second: no-fame_avatar_44
+  - first:
+      213: 21300090
+    second: no-fame_avatar_45
+  - first:
+      213: 21300092
+    second: no-fame_avatar_46
+  - first:
+      213: 21300094
+    second: no-fame_avatar_47
+  - first:
+      213: 21300096
+    second: no-fame_avatar_48
+  - first:
+      213: 21300098
+    second: no-fame_avatar_49
+  - first:
+      213: 21300100
+    second: no-fame_avatar_50
+  - first:
+      213: 21300102
+    second: no-fame_avatar_51
+  - first:
+      213: 21300104
+    second: no-fame_avatar_52
+  - first:
+      213: 21300106
+    second: no-fame_avatar_53
+  - first:
+      213: 21300108
+    second: no-fame_avatar_54
+  - first:
+      213: 21300110
+    second: no-fame_avatar_55
+  - first:
+      213: 21300112
+    second: no-fame_avatar_56
+  - first:
+      213: 21300114
+    second: no-fame_avatar_57
+  - first:
+      213: 21300116
+    second: no-fame_avatar_58
+  - first:
+      213: 21300118
+    second: no-fame_avatar_59
+  - first:
+      213: 21300120
+    second: no-fame_avatar_60
+  - first:
+      213: 21300122
+    second: no-fame_avatar_61
+  - first:
+      213: 21300124
+    second: no-fame_avatar_62
+  - first:
+      213: 21300126
+    second: no-fame_avatar_63
+  - first:
+      213: 21300128
+    second: no-fame_avatar_64
+  - first:
+      213: 21300130
+    second: no-fame_avatar_65
+  - first:
+      213: 21300132
+    second: no-fame_avatar_66
+  - first:
+      213: 21300134
+    second: no-fame_avatar_67
+  - first:
+      213: 21300136
+    second: no-fame_avatar_68
+  - first:
+      213: 21300138
+    second: no-fame_avatar_69
+  - first:
+      213: 21300140
+    second: no-fame_avatar_70
+  - first:
+      213: 21300142
+    second: no-fame_avatar_71
+  - first:
+      213: 21300144
+    second: no-fame_avatar_72
+  - first:
+      213: 21300146
+    second: no-fame_avatar_73
+  - first:
+      213: 21300148
+    second: no-fame_avatar_74
+  - first:
+      213: 21300150
+    second: no-fame_avatar_75
+  - first:
+      213: 21300152
+    second: no-fame_avatar_76
+  - first:
+      213: 21300154
+    second: no-fame_avatar_77
+  - first:
+      213: 21300156
+    second: no-fame_avatar_78
+  - first:
+      213: 21300158
+    second: no-fame_avatar_79
+  - first:
+      213: 21300160
+    second: no-fame_avatar_80
+  - first:
+      213: 21300162
+    second: no-fame_avatar_81
+  - first:
+      213: 21300164
+    second: no-fame_avatar_82
+  - first:
+      213: 21300166
+    second: no-fame_avatar_83
+  - first:
+      213: 21300168
+    second: no-fame_avatar_84
+  - first:
+      213: 21300170
+    second: no-fame_avatar_85
+  - first:
+      213: 21300172
+    second: no-fame_avatar_86
+  - first:
+      213: 21300174
+    second: no-fame_avatar_87
+  - first:
+      213: 21300176
+    second: no-fame_avatar_88
+  - first:
+      213: 21300178
+    second: no-fame_avatar_89
+  - first:
+      213: 21300180
+    second: no-fame_avatar_90
+  - first:
+      213: 21300182
+    second: no-fame_avatar_91
+  - first:
+      213: 21300184
+    second: no-fame_avatar_92
+  - first:
+      213: 21300186
+    second: no-fame_avatar_93
+  - first:
+      213: 21300188
+    second: no-fame_avatar_94
+  - first:
+      213: 21300190
+    second: no-fame_avatar_95
+  - first:
+      213: 21300192
+    second: no-fame_avatar_96
+  - first:
+      213: 21300194
+    second: no-fame_avatar_97
+  - first:
+      213: 21300196
+    second: no-fame_avatar_98
+  - first:
+      213: 21300198
+    second: no-fame_avatar_99
+  - first:
+      213: 21300200
+    second: no-fame_avatar_100
+  - first:
+      213: 21300202
+    second: no-fame_avatar_101
+  - first:
+      213: 21300204
+    second: no-fame_avatar_102
+  - first:
+      213: 21300206
+    second: no-fame_avatar_103
+  - first:
+      213: 21300208
+    second: no-fame_avatar_104
+  - first:
+      213: 21300210
+    second: no-fame_avatar_105
+  - first:
+      213: 21300212
+    second: no-fame_avatar_106
+  - first:
+      213: 21300214
+    second: no-fame_avatar_107
+  - first:
+      213: 21300216
+    second: no-fame_avatar_108
+  - first:
+      213: 21300218
+    second: no-fame_avatar_109
+  - first:
+      213: 21300220
+    second: no-fame_avatar_110
+  - first:
+      213: 21300222
+    second: no-fame_avatar_111
+  - first:
+      213: 21300224
+    second: no-fame_avatar_112
+  - first:
+      213: 21300226
+    second: no-fame_avatar_113
+  - first:
+      213: 21300228
+    second: no-fame_avatar_114
+  - first:
+      213: 21300230
+    second: no-fame_avatar_115
+  - first:
+      213: 21300232
+    second: no-fame_avatar_116
+  - first:
+      213: 21300234
+    second: no-fame_avatar_117
+  - first:
+      213: 21300236
+    second: no-fame_avatar_118
+  - first:
+      213: 21300238
+    second: no-fame_avatar_119
+  - first:
+      213: 21300240
+    second: no-fame_avatar_120
+  - first:
+      213: 21300242
+    second: no-fame_avatar_121
+  - first:
+      213: 21300244
+    second: no-fame_avatar_122
+  - first:
+      213: 21300246
+    second: no-fame_avatar_123
+  - first:
+      213: 21300248
+    second: no-fame_avatar_124
+  - first:
+      213: 21300250
+    second: no-fame_avatar_125
+  - first:
+      213: 21300252
+    second: no-fame_avatar_126
+  - first:
+      213: 21300254
+    second: no-fame_avatar_127
+  - first:
+      213: 21300256
+    second: no-fame_avatar_128
+  - first:
+      213: 21300258
+    second: no-fame_avatar_129
+  - first:
+      213: 21300260
+    second: no-fame_avatar_130
+  - first:
+      213: 21300262
+    second: no-fame_avatar_131
+  - first:
+      213: 21300264
+    second: no-fame_avatar_132
+  - first:
+      213: 21300266
+    second: no-fame_avatar_133
+  - first:
+      213: 21300268
+    second: no-fame_avatar_134
+  - first:
+      213: 21300270
+    second: no-fame_avatar_135
+  - first:
+      213: 21300272
+    second: no-fame_avatar_136
+  - first:
+      213: 21300274
+    second: no-fame_avatar_137
+  - first:
+      213: 21300276
+    second: no-fame_avatar_138
+  - first:
+      213: 21300278
+    second: no-fame_avatar_139
+  - first:
+      213: 21300280
+    second: no-fame_avatar_140
+  - first:
+      213: 21300282
+    second: no-fame_avatar_141
+  - first:
+      213: 21300284
+    second: no-fame_avatar_142
+  - first:
+      213: 21300286
+    second: no-fame_avatar_143
+  - first:
+      213: 21300288
+    second: no-fame_avatar_144
+  - first:
+      213: 21300290
+    second: no-fame_avatar_145
+  - first:
+      213: 21300292
+    second: no-fame_avatar_146
+  - first:
+      213: 21300294
+    second: no-fame_avatar_147
+  - first:
+      213: 21300296
+    second: no-fame_avatar_148
+  - first:
+      213: 21300298
+    second: no-fame_avatar_149
+  - first:
+      213: 21300300
+    second: no-fame_avatar_150
+  - first:
+      213: 21300302
+    second: no-fame_avatar_151
+  - first:
+      213: 21300304
+    second: no-fame_avatar_152
+  - first:
+      213: 21300306
+    second: no-fame_avatar_153
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 7
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: no-fame_avatar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4c5f6076d7ddc4ebc270c1c0496a25
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93cef720c1c50f4a978ef49f32e52fc
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00918f5cec0408c448e0002eed3cf4d9
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_3
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df0739bd92a7e14e9892a13e96d5d1b
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_4
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db48307d2597dcb4785eacbb5bda9076
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_5
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5f8e90d2ddf1f46be925aee8018498
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3272d5d3b78e4194feabe30aefe16
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_7
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5cd0d3384a10641a86e986ecd7261b
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_8
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6071e03a0d3c874dac27ec9cb3ba805
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_9
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ef3640c87475147a7cca364a6acf20
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_10
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d017e2ec3ff5a459255a4501dd28ec
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_11
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c7ff657e78fb346a0dcef09508bc34
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_12
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2065c29fdd8a10b4ba472bdec069e646
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_13
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3de0bc922874f4f9fd97dd190b0183
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_14
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdad7bd0e7140b64ebd6f1d731423cc0
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_15
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0146ef87d0bb8747b6af04b298a8adb
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_16
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484795893fa8dfa4dbeb0915a48847d3
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_17
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb4cbbdd0b131546811fa7308d4a245
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_18
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b18ddc2be233047af769659f9afc79
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_19
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c153b935434fb41b5ad6b600d33350
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_20
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605db0f478e102a4b935a1af0e07edb1
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2b80ebf54ad5a41bebd9cd4962d1a1
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_22
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb7ac452963ebb46a991deb3735d64f
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_23
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18e34498f5720447882c9e9b2397061
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_24
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c597f4315f9518459be9fff4bbb1477
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_25
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15113558b217bee44a447195c17c8627
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5417ad66255e8e48b6c72f3dec208d7
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_27
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7afa0571b65974891f93fa5c986d9e
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_28
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b98665d7498dfc46a7ad01009301573
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_29
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba93b94db7f47546b1b79fa569833b1
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_30
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776c19ec4e135f24e82b840ef7b431bc
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_31
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6295532e4cfb54ca7a1bb3ae731bfb
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_32
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781803b4c32251843bc463df354dd875
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_33
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502ace791e67c174e96f03ab42694db9
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_34
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d56c4e5ce35a74eac0e6cf0daf7015
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_35
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2988f51b22433b4d9a87e0e47204bde
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_36
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be0884f2afa18445b1aca2b495e1a74
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_37
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cc758c84002844ea7e77c7700e2f5e
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_38
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cced20a77936447ba4bac83aba4e4d
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_39
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e54855e48e7ea4b901c90fb2f203a4
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_40
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360aea5ae761ea9438e4327ca180a6c9
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_41
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 97
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c93e6024d3043142b0fa8be14362a25
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cac6ac0d3eb57e4b80aca29fe6d445b
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_43
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b1e1c1a7a155f4481b3d407b4498f0
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_44
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84fd56519ff9e244909c3af790d6a7a
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_45
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf716403e417fb46b7f7ad91e80b334
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_46
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a18723c440eb74f909f2515cabd1d7
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_47
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c421dd7e899cc564aa1d6d0e1d780938
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_48
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f0060a4a5623d428c6bdbd8dafb085
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_49
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acffe7a9d8bfeec458ac602b52baefbb
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_50
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a914d0c51d0a864b9e2bf80cb0c5b22
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_51
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296a7f94ff67652448640693e95922d0
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_52
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0a642dd3cf3b741bcb8301dce4568f
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_53
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ceda0b5f4934242977d846ebab3c33
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_54
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d17176585b6788418a88ebc42e4f636
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_55
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7412b7ac5831e6a4e9e8b37c0c65b168
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_56
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3a833bd99051d4fbcbb7fa0f249d53
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_57
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9c9ffdf63f248469586691d3400b78
+      internalID: 21300114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_58
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ee746c99da1d54cb19fed54f418260
+      internalID: 21300116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_59
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ec57f83a12b6d42a2be96c9fde6e09
+      internalID: 21300118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_60
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3475de4eeb14b9441b815cef1ec7d837
+      internalID: 21300120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_61
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc288cad51d29d40a53aa435834ea5a
+      internalID: 21300122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_62
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 194
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca79c302852a37246905d5aafe54968b
+      internalID: 21300124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f1f8101216d38448e1713777e2b5ad
+      internalID: 21300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_64
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843b226a9de4b9644835df5755d9c2fd
+      internalID: 21300128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_65
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91969d1a213fb2c438e3ac10a1e33642
+      internalID: 21300130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_66
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f822c438801db3c4395c930d72c106ff
+      internalID: 21300132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_67
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d137f9d8105bdc64d93eef6e10d1206f
+      internalID: 21300134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_68
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd3c6c8a30ef784780f025803385fff
+      internalID: 21300136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_69
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182bda0f63b46064db90a2c3ce715ba6
+      internalID: 21300138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_70
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d397be58829035347946dbda0f4cb78f
+      internalID: 21300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_71
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58e5957a440e4c4286b2c8c4c96d6a5
+      internalID: 21300142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_72
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d7640decbe67c47b116eff42428a54
+      internalID: 21300144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_73
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882a9e029db093040a434db7179e7596
+      internalID: 21300146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_74
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f337d083e1de7e14a8bd743f1c944855
+      internalID: 21300148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_75
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcb51e87865036448ffe14b91af505f
+      internalID: 21300150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_76
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd01a63bda743d744adc42c5b7b55e91
+      internalID: 21300152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_77
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62f8ddced2037044bd6ab03a6562fdd
+      internalID: 21300154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_78
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e463ec3e75d410244b045c2add6641b7
+      internalID: 21300156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_79
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d0b7b9d1785d14eac7998a99f826eb
+      internalID: 21300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_80
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638c21179cc42db4cb102a4e13e169ff
+      internalID: 21300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_81
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7600adfb82dc3cc4ab553f6cbac757e6
+      internalID: 21300162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_82
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5320ee274c509554b823b2e3789d7298
+      internalID: 21300164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_83
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 291
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49199ed9176279d438fc2260d24bd223
+      internalID: 21300166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9e04b3aabb44d48a938beb710d0d35
+      internalID: 21300168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_85
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f7e8d21122b194d8026211c4259b18
+      internalID: 21300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_86
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c53572fc49772e4d83593a84f980f40
+      internalID: 21300172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_87
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c243780d59f49b4fa78f09d4708e058
+      internalID: 21300174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_88
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9caea811b07084d97018d2663acbf5
+      internalID: 21300176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_89
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e7881ae8ce1f544a320177535d68ff
+      internalID: 21300178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_90
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b856170ca438e44824b6d83f5877a2
+      internalID: 21300180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_91
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1c99a7089eb5644bd122596fcdc579
+      internalID: 21300182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_92
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cc91ee268c38c40a6753ffa6840c65
+      internalID: 21300184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_93
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbcd086d4b20e5439b4506ec22b8efc
+      internalID: 21300186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_94
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d44ae460be1621439ad017d82333892
+      internalID: 21300188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_95
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b196f7d81b3c93f409926eb106a4473c
+      internalID: 21300190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_96
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d1176f6473c0545b6104ee0768488d
+      internalID: 21300192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_97
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b3a217db88908438e6b5402cbc7d17
+      internalID: 21300194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_98
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8330254434d4641a6bed840affb46d
+      internalID: 21300196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_99
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29913e7e4e0df474e9f5baffff2a2214
+      internalID: 21300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_100
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b447d70456113a04395413034aac0cd2
+      internalID: 21300200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_101
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596774e69b105b940b2d2399379c11f1
+      internalID: 21300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_102
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8160a3dd9aa0fc345871d0c609b3d9c9
+      internalID: 21300204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_103
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a17b8009c20db4c81c00ceab67a039
+      internalID: 21300206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_104
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 388
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0391aa2f2d3ee8947b1a4942dcd7412d
+      internalID: 21300208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5a570ffa487d04c91e97dc3d5f4b77
+      internalID: 21300210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_106
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7c8f774618f6143945812f85a73ff7
+      internalID: 21300212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_107
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3e07e14fdbcd44dbaf63d8ccac6617
+      internalID: 21300214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_108
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9c1ad876dfbc24e8cef657e9d884ef
+      internalID: 21300216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_109
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8a8513de155214cba986dd7d3cdccf
+      internalID: 21300218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_110
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9c8f30c02ac06438d40c2e1105d999
+      internalID: 21300220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_111
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4491b462370ddd240952e641b6a98b62
+      internalID: 21300222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_112
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d6d61f5fefb3c4b8fa4ae2b9355dd9
+      internalID: 21300224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_113
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ecb5213bfe3ac4789ec3a973b8f90f
+      internalID: 21300226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_114
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ef294ea488ea54e88801d15850e67b
+      internalID: 21300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_115
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcea9c5f18280e48a22d20fcb294d44
+      internalID: 21300230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_116
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759b0d815cf99ab4f973d48ea88732d0
+      internalID: 21300232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_117
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bb1c7c61174c64182585ce37a2d011
+      internalID: 21300234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_118
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc250e5673b3be4792cf7583ef2d0e3
+      internalID: 21300236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_119
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d77aefe6fa5cb4381fcb7fdb8f4d06
+      internalID: 21300238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_120
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03b2bb9a3d47c049a313118bd490ba5
+      internalID: 21300240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_121
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdfe164ed2c59543924d64a4e799a24
+      internalID: 21300242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_122
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5898b3b45dd3aab42a044bc223173282
+      internalID: 21300244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_123
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa8289b1431ed143877f25038fcff30
+      internalID: 21300246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_124
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7176a2c55a809a148ac2ae933782f6b4
+      internalID: 21300248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_125
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 485
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cc3420dcd84fd4d85a596528191ca1
+      internalID: 21300250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee779c6a93c3fae49b57a1af91f31acb
+      internalID: 21300252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_127
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa651ab36b3b95418e8851594631059
+      internalID: 21300254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_128
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962aff236a08dab4ead662aa829dac69
+      internalID: 21300256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_129
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e725b3e652736b542b0c4b29700f6fff
+      internalID: 21300258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_130
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd54f3a3150a6c34392fe0c9c37adbd8
+      internalID: 21300260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_131
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba0f23259ab3ef46ab5ac891bd264f2
+      internalID: 21300262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_132
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6caa697eb5fc14a8c21005fa97fa62
+      internalID: 21300264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_133
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b571eb4ede2f6824280f08fedd585147
+      internalID: 21300266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_134
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a62a19c78078c9488b5fc573450f636
+      internalID: 21300268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_135
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0e682f9a0b6c74988e2f16a36bd5a3
+      internalID: 21300270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_136
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b082dbd7f4d6f5842b230448b642c820
+      internalID: 21300272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_137
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32814867628208c42b3d4fcb073fef32
+      internalID: 21300274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_138
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4008f7278c638204b896076afe35494e
+      internalID: 21300276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_139
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0d3a5083e6e084db6836edca43ca31
+      internalID: 21300278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_140
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa82d36edb3db84d966956191111882
+      internalID: 21300280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_141
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7646ad246d9e1f04ab03e22cfc84236f
+      internalID: 21300282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_142
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4ac81ffc6df2a47af86c5f148e0bdd
+      internalID: 21300284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_143
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478e6a8f3d893d54c9a113f42f317a13
+      internalID: 21300286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_144
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a345ed020b55d24aa426c3a7e96a9d8
+      internalID: 21300288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_145
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4363864f3d423e64191312f019bfc40a
+      internalID: 21300290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_146
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 582
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdec0660adbb30549a1545861aafb073
+      internalID: 21300292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_147
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f09fee705a8d254884ffd2dec5c17ac
+      internalID: 21300294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_148
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858562405440cde4fb4b7381d41656cc
+      internalID: 21300296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_149
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdfc95bb7464824ca02b484eaf3820a
+      internalID: 21300298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_150
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70df974d29df624c80800a97d490347
+      internalID: 21300300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_151
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88344a64b8eaf5f4597e1ff13de28cab
+      internalID: 21300302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_152
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded6459e47da8874c892e08825a9ef66
+      internalID: 21300304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: no-fame_avatar_153
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 679
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750510a25bf42b7468caab119e892997
+      internalID: 21300306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      no-fame_avatar_0: 21300000
+      no-fame_avatar_1: 21300002
+      no-fame_avatar_10: 21300020
+      no-fame_avatar_100: 21300200
+      no-fame_avatar_101: 21300202
+      no-fame_avatar_102: 21300204
+      no-fame_avatar_103: 21300206
+      no-fame_avatar_104: 21300208
+      no-fame_avatar_105: 21300210
+      no-fame_avatar_106: 21300212
+      no-fame_avatar_107: 21300214
+      no-fame_avatar_108: 21300216
+      no-fame_avatar_109: 21300218
+      no-fame_avatar_11: 21300022
+      no-fame_avatar_110: 21300220
+      no-fame_avatar_111: 21300222
+      no-fame_avatar_112: 21300224
+      no-fame_avatar_113: 21300226
+      no-fame_avatar_114: 21300228
+      no-fame_avatar_115: 21300230
+      no-fame_avatar_116: 21300232
+      no-fame_avatar_117: 21300234
+      no-fame_avatar_118: 21300236
+      no-fame_avatar_119: 21300238
+      no-fame_avatar_12: 21300024
+      no-fame_avatar_120: 21300240
+      no-fame_avatar_121: 21300242
+      no-fame_avatar_122: 21300244
+      no-fame_avatar_123: 21300246
+      no-fame_avatar_124: 21300248
+      no-fame_avatar_125: 21300250
+      no-fame_avatar_126: 21300252
+      no-fame_avatar_127: 21300254
+      no-fame_avatar_128: 21300256
+      no-fame_avatar_129: 21300258
+      no-fame_avatar_13: 21300026
+      no-fame_avatar_130: 21300260
+      no-fame_avatar_131: 21300262
+      no-fame_avatar_132: 21300264
+      no-fame_avatar_133: 21300266
+      no-fame_avatar_134: 21300268
+      no-fame_avatar_135: 21300270
+      no-fame_avatar_136: 21300272
+      no-fame_avatar_137: 21300274
+      no-fame_avatar_138: 21300276
+      no-fame_avatar_139: 21300278
+      no-fame_avatar_14: 21300028
+      no-fame_avatar_140: 21300280
+      no-fame_avatar_141: 21300282
+      no-fame_avatar_142: 21300284
+      no-fame_avatar_143: 21300286
+      no-fame_avatar_144: 21300288
+      no-fame_avatar_145: 21300290
+      no-fame_avatar_146: 21300292
+      no-fame_avatar_147: 21300294
+      no-fame_avatar_148: 21300296
+      no-fame_avatar_149: 21300298
+      no-fame_avatar_15: 21300030
+      no-fame_avatar_150: 21300300
+      no-fame_avatar_151: 21300302
+      no-fame_avatar_152: 21300304
+      no-fame_avatar_153: 21300306
+      no-fame_avatar_16: 21300032
+      no-fame_avatar_17: 21300034
+      no-fame_avatar_18: 21300036
+      no-fame_avatar_19: 21300038
+      no-fame_avatar_2: 21300004
+      no-fame_avatar_20: 21300040
+      no-fame_avatar_21: 21300042
+      no-fame_avatar_22: 21300044
+      no-fame_avatar_23: 21300046
+      no-fame_avatar_24: 21300048
+      no-fame_avatar_25: 21300050
+      no-fame_avatar_26: 21300052
+      no-fame_avatar_27: 21300054
+      no-fame_avatar_28: 21300056
+      no-fame_avatar_29: 21300058
+      no-fame_avatar_3: 21300006
+      no-fame_avatar_30: 21300060
+      no-fame_avatar_31: 21300062
+      no-fame_avatar_32: 21300064
+      no-fame_avatar_33: 21300066
+      no-fame_avatar_34: 21300068
+      no-fame_avatar_35: 21300070
+      no-fame_avatar_36: 21300072
+      no-fame_avatar_37: 21300074
+      no-fame_avatar_38: 21300076
+      no-fame_avatar_39: 21300078
+      no-fame_avatar_4: 21300008
+      no-fame_avatar_40: 21300080
+      no-fame_avatar_41: 21300082
+      no-fame_avatar_42: 21300084
+      no-fame_avatar_43: 21300086
+      no-fame_avatar_44: 21300088
+      no-fame_avatar_45: 21300090
+      no-fame_avatar_46: 21300092
+      no-fame_avatar_47: 21300094
+      no-fame_avatar_48: 21300096
+      no-fame_avatar_49: 21300098
+      no-fame_avatar_5: 21300010
+      no-fame_avatar_50: 21300100
+      no-fame_avatar_51: 21300102
+      no-fame_avatar_52: 21300104
+      no-fame_avatar_53: 21300106
+      no-fame_avatar_54: 21300108
+      no-fame_avatar_55: 21300110
+      no-fame_avatar_56: 21300112
+      no-fame_avatar_57: 21300114
+      no-fame_avatar_58: 21300116
+      no-fame_avatar_59: 21300118
+      no-fame_avatar_6: 21300012
+      no-fame_avatar_60: 21300120
+      no-fame_avatar_61: 21300122
+      no-fame_avatar_62: 21300124
+      no-fame_avatar_63: 21300126
+      no-fame_avatar_64: 21300128
+      no-fame_avatar_65: 21300130
+      no-fame_avatar_66: 21300132
+      no-fame_avatar_67: 21300134
+      no-fame_avatar_68: 21300136
+      no-fame_avatar_69: 21300138
+      no-fame_avatar_7: 21300014
+      no-fame_avatar_70: 21300140
+      no-fame_avatar_71: 21300142
+      no-fame_avatar_72: 21300144
+      no-fame_avatar_73: 21300146
+      no-fame_avatar_74: 21300148
+      no-fame_avatar_75: 21300150
+      no-fame_avatar_76: 21300152
+      no-fame_avatar_77: 21300154
+      no-fame_avatar_78: 21300156
+      no-fame_avatar_79: 21300158
+      no-fame_avatar_8: 21300016
+      no-fame_avatar_80: 21300160
+      no-fame_avatar_81: 21300162
+      no-fame_avatar_82: 21300164
+      no-fame_avatar_83: 21300166
+      no-fame_avatar_84: 21300168
+      no-fame_avatar_85: 21300170
+      no-fame_avatar_86: 21300172
+      no-fame_avatar_87: 21300174
+      no-fame_avatar_88: 21300176
+      no-fame_avatar_89: 21300178
+      no-fame_avatar_9: 21300018
+      no-fame_avatar_90: 21300180
+      no-fame_avatar_91: 21300182
+      no-fame_avatar_92: 21300184
+      no-fame_avatar_93: 21300186
+      no-fame_avatar_94: 21300188
+      no-fame_avatar_95: 21300190
+      no-fame_avatar_96: 21300192
+      no-fame_avatar_97: 21300194
+      no-fame_avatar_98: 21300196
+      no-fame_avatar_99: 21300198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
